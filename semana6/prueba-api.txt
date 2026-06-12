@@ -1,0 +1,28 @@
+PRUEBA DE API
+
+Método: POST
+
+URL:
+http://localhost:3000/registro
+
+Datos enviados (JSON):
+{
+      "nombre": "Sofia",
+        "correo": "sofia@email.com"
+}
+
+Respuesta esperada:
+{
+      "mensaje": "Datos recibidos correctamente",
+        "datos": {
+                "nombre": "Sofia",
+                    "correo": "sofia@email.com"
+        }
+}
+
+Resultado:
+La prueba fue exitosa y el servidor recibió los datos correctamente.git add .
+
+        }
+}
+}
